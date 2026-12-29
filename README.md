@@ -1,127 +1,116 @@
+
+image(1).webpimage(2).webpimage(3).webpimage(4).webpimage(5).webpimage(6).webpimage(8).webpimage(9).webpimage(10).webpimage(20261229-185939).webpimage(20261229-185946).webpimage(20261229-185953).webpimage(20261229-185958).webpimage(20261229-190005).webpimage(20261229-190010).webp
+Atualizei o README com base nas 15 capturas do Vantera Pulse v1.5.0, incluindo:
+
+Benchmark de CPU, GPU, RAM e disco.
+Controle de ventoinhas e watercooler.
+Integração com Microsoft Defender.
+Perfis de otimização e energia.
+Monitoramento de hardware.
+Limpeza, reparação e restauração do Windows.
+Diagnóstico de rede.
+Não incluí as capturas diretamente porque exibem informações pessoais do seu computador.
+
+
+README.md
+use as imagens que mandei para carregar no read me
+Incluí as 15 imagens originais do Vantera Pulse no README, com o dashboard e o benchmark em destaque e as demais telas em galerias expansíveis.
+
+Vantera-Pulse.zip
+ — README e todas as imagens.
+README.md
+ — arquivo individual.
+Extraia o ZIP e envie o junto com a pasta assets para a raiz do repositório GitHub.
+
+Mantive as capturas originais, incluindo as informações visíveis do seu computador.
+
+
+Vantera-Pulse.zip
+
+README.md
+estou colocando agora no programa a versão multi linguagem
+Boa! Isso amplia bastante o potencial internacional do Vantera Pulse.
+
+Eu priorizaria estes idiomas:
+
+🇧🇷 Português (Brasil)
+🇺🇸 Inglês
+🇪🇸 Espanhol
+🇩🇪 Alemão
+🇫🇷 Francês
+🇯🇵 Japonês
+🇨🇳 Chinês simplificado
+🇷🇺 Russo
+Também recomendo tornar o README principal em inglês e disponibilizar versões traduzidas com um seletor de idiomas no topo, seguindo o padrão de projetos internacionais no GitHub.
+
+Quando finalizar a implementação, podemos atualizar o README e as badges para destacar o suporte multilíngue.
+
+faça
+adendo de tirar as img pois n esta carregando
+a versão atual esta 1.6
+Atualizei o Vantera Pulse v1.6 com:
+
+README principal em inglês.
+Seletor de 8 idiomas.
+Todas as imagens e badges removidas.
+Suporte multilíngue do aplicativo indicado como em desenvolvimento.
+Links entre traduções verificados.
+Extraia os oito arquivos .md na raiz do repositório GitHub.
+
+
+Vantera-Pulse.zip
+manda em arquivo de texto mesmo para eu atulizar
+Versão 1.6 em inglês, sem imagens e pronta para copiar e colar no GitHub.
+
+
+README.txt
+
+
+
+
 # Vantera Pulse
 
-![Versão 1.5.0](https://img.shields.io/badge/versão-1.5.0-ADFF2F?style=flat-square&labelColor=111311) ![Windows](https://img.shields.io/badge/Windows-111311?style=flat-square) ![Português do Brasil](https://img.shields.io/badge/interface-PT--BR-ADFF2F?style=flat-square&labelColor=111311)
+**Windows · v1.6**
 
-**Meça o desempenho do PC, ajuste o Windows e confira o que mudou.**
+**English** · [Português (BR)](README.pt-BR.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [Русский](README.ru.md)
 
-O Vantera Pulse reúne monitoramento, benchmark e manutenção do Windows. Você pode testar o computador antes de alterar uma configuração, repetir o teste e desfazer ajustes individualmente.
+> App translations are in progress.
 
-![Painel inicial com uso de CPU, memória e disco](assets/inicio.png)
+**Monitor your Windows PC, tune settings and measure the difference.**
 
-## Primeiro teste
+Dashboard · CPU, memory, disk usage and uptime
 
-1. Em **Início**, confira o uso de memória, processador e disco. Feche jogos e outros programas pesados.
-2. Abra **Benchmark**, escolha um teste e clique em **Começar teste**. Anote o resultado e, se testar a GPU, a resolução.
-3. Em **Otimizar**, escolha **Leve**, **Equilibrado** ou **Jogos**. Revise a descrição de cada ajuste e clique em **Aplicar**. Para avaliar um ajuste específico, altere apenas uma opção por vez.
-4. Repita o mesmo teste com a mesma resolução, plano de energia e aplicativos abertos. Se a diferença for pequena, faça mais uma rodada para avaliar a variação entre testes.
-5. Para voltar à configuração anterior, abra **Restauração** e selecione **Desfazer** ao lado do ajuste ou **Desfazer tudo**.
+## Compare performance before and after a change
 
-## Benchmark
+1. Close demanding apps. In **Benchmark**, run the full suite or test the CPU or GPU separately. Record the score.
+2. In **Otimizar**, choose a profile, review the settings and apply one change at a time.
+3. Repeat the test under the same conditions. In **Restauração**, undo a single change or restore all previous settings.
 
-![Benchmark de CPU, GPU, memória e disco](assets/benchmark.png)
+The full test covers CPU, memory, disk and GPU. The live 3D scene shows FPS, temperature and power draw at 1080p, 1440p or 4K. It stops if the GPU reaches 90 °C.
 
-| Teste | O que você pode comparar |
-| --- | --- |
-| Completo | Resultados de CPU, memória, disco e GPU, com velocidade de cópia da RAM e taxas de leitura e gravação do disco. |
-| Processador (CPU) | Desempenho de um núcleo e de todos os núcleos, com acompanhamento das tarefas em execução. |
-| Placa de vídeo (GPU) | Desempenho em uma cena 3D com exibição de quadros por segundo (FPS). |
+## Explore the app
 
-Para acompanhar a GPU sob carga contínua, selecione **1080p**, **1440p** ou **4K** e clique em **Abrir cena 3D**. A tela mostra FPS, temperatura e consumo. A cena é encerrada automaticamente se a GPU atingir 90 °C.
+### Performance and protection
 
-## Monitoramento e controle
+- Optimization profiles for everyday use and gaming
+- Quick, full and folder scans with Microsoft Defender
+- RAM usage by app
+- Windows power plans
+- Temperatures, fan speeds and pump controls on compatible hardware
 
-| Tela | Recursos |
-| --- | --- |
-| Início | Uso de CPU, RAM e disco, tempo desde a última reinicialização e 12 ações rápidas. |
-| Hardware | Processador, módulos de memória, placa-mãe, BIOS, GPUs, drivers, saúde dos discos e versão do Windows. |
-| Memória RAM | Consumo por aplicativo, encerramento de programas e limpeza temporária da RAM. Salve seu trabalho antes de fechar um programa. |
-| Plano de energia | Consulta e seleção dos planos disponíveis no Windows. |
-| Ventoinhas | Temperaturas de CPU e GPU, rotações das ventoinhas e da bomba de refrigeração líquida em equipamentos compatíveis. |
+### System tools
 
-Em **Ventoinhas**, o perfil **BIOS** mantém o controle com a placa-mãe. Os perfis **Silencioso**, **Equilibrado**, **Jogos** e **Máximo** permitem ajustar a refrigeração em dispositivos compatíveis. Ao fechar o aplicativo, o controle volta à BIOS. Alguns controladores permanecem sob gestão do software do fabricante.
+- Processor, motherboard, graphics and drive health
+- Review temporary files and caches before deleting them
+- Disk space and files over 100 MB
+- Manage startup apps without uninstalling them
+- Find programs and open their uninstallers
+- Test latency and clear the DNS cache
 
-## Manutenção do Windows
+### Maintenance
 
-| Tela | Recursos |
-| --- | --- |
-| Antivírus | Verificações rápidas, completas ou por pasta com o Microsoft Defender. Consulte o histórico de ameaças e atualize as definições de vírus. |
-| Limpeza | Veja quanto espaço pode liberar e selecione arquivos temporários, caches, relatórios de erro ou itens da Lixeira. |
-| Armazenamento | Consulte o espaço livre por unidade, otimize discos e localize arquivos maiores que 100 MB na pasta do usuário. A busca não exclui arquivos. |
-| Abrem com o PC | Ative ou desative a inicialização automática de programas sem desinstalá-los. |
-| Remover programas | Pesquise pelo nome e abra o desinstalador do aplicativo escolhido. |
-| Internet | Teste o tempo de resposta do roteador, da Cloudflare e do Google, consulte conexões ativas e limpe o cache DNS. |
-| Reparar Windows | Crie um ponto de restauração, verifique arquivos do sistema (SFC), repare a imagem do Windows (DISM), procure erros no disco (CHKDSK) ou redefina a rede (Winsock). |
+- Create a restore point and run Windows repair tools
+- Undo selected tweaks or open Windows System Restore
 
 > [!IMPORTANT]
-> **Restauração** desfaz os ajustes registrados pelo Vantera Pulse. A opção **Restauração do Sistema** abre a ferramenta do Windows para voltar a um ponto salvo. Nenhuma dessas opções substitui o backup de arquivos pessoais. Revise a Lixeira antes de esvaziá-la.
-
-Quando uma ação exigir permissões elevadas, use **Abrir como administrador** no topo da janela.
-
-## Galeria de telas
-
-<details>
-<summary>Desempenho e proteção · 5 telas</summary>
-
-**Otimizar**
-
-![Otimizar](assets/otimizar.png)
-
-**Antivírus**
-
-![Antivírus](assets/antivirus.png)
-
-**Memória RAM**
-
-![Memória RAM](assets/ram.png)
-
-**Plano de energia**
-
-![Plano de energia](assets/energia.png)
-
-**Ventoinhas**
-
-![Ventoinhas](assets/ventoinhas.png)
-
-</details>
-
-<details>
-<summary>Sistema e conectividade · 6 telas</summary>
-
-**Hardware**
-
-![Hardware](assets/hardware.png)
-
-**Limpeza**
-
-![Limpeza](assets/limpeza.png)
-
-**Armazenamento**
-
-![Armazenamento](assets/armazenamento.png)
-
-**Abrem com o PC**
-
-![Abrem com o PC](assets/inicializacao.png)
-
-**Remover programas**
-
-![Remover programas](assets/programas.png)
-
-**Internet**
-
-![Internet](assets/internet.png)
-
-</details>
-
-<details>
-<summary>Reparo e restauração · 2 telas</summary>
-
-**Reparar Windows**
-
-![Reparar Windows](assets/reparo.png)
-
-**Restauração**
-
-![Restauração](assets/restauracao.png)
-
-</details>
+> Back up personal files before maintenance. Undoing tweaks cannot recover deleted files.
